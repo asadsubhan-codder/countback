@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BzjCYoDI.js","./index-B_johr3g.js","./rolldown-runtime-BLXQ4ufn.js","./index-_ZIIhhFr.css"])))=>i.map(i=>d[i]);
+import{n as e,r as t}from"./index-B_johr3g.js";var n;{let e=n||={};e.BundleAlreadyExists=`BUNDLE_ALREADY_EXISTS`,e.BundleNotFound=`BUNDLE_NOT_FOUND`,e.RequestFailed=`REQUEST_FAILED`,e.SyncInProgress=`SYNC_IN_PROGRESS`}var r=e(`LiveUpdate`,{web:()=>t(()=>import(`./web-BzjCYoDI.js`).then(e=>new e.LiveUpdateWeb),__vite__mapDeps([0,1,2,3]),import.meta.url)});export{r as LiveUpdate};
